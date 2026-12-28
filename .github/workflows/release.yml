@@ -1,0 +1,43 @@
+# Push a tag such as v0.1.0 to build the app and publish it as a release.
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      GODOT: 4.7.1
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get Godot
+        run: |
+          base=https://github.com/godotengine/godot/releases/download/$GODOT-stable
+          cd "$RUNNER_TEMP"
+          curl -fsSLO "$base/Godot_v$GODOT-stable_linux.x86_64.zip"
+          curl -fsSLO "$base/Godot_v$GODOT-stable_export_templates.tpz"
+          sha512sum -c <<'SUMS'
+          afcc83d8d3d298038f19c58744a0d660fa75dd4baa33cb55d1011bb2565a2a8c2381728924564cb909e37c205a23f21b521b23bd057993afd43ae4da0b2f9d47  Godot_v4.7.1-stable_export_templates.tpz
+          4ccdab7a48eeccbe8819a2fc1f6262f8d72065d98601bcb3743fcbd7ebd39f373758a788ee3293a05ec5b2c48538266c437404312e372225cd2df273945a2de9  Godot_v4.7.1-stable_linux.x86_64.zip
+          SUMS
+          unzip -q "Godot_v$GODOT-stable_linux.x86_64.zip"
+          mv "Godot_v$GODOT-stable_linux.x86_64" godot
+          templates="$HOME/.local/share/godot/export_templates/$GODOT.stable"
+          mkdir -p "$templates"
+          unzip -qj "Godot_v$GODOT-stable_export_templates.tpz" templates/linux_release.x86_64 -d "$templates"
+      - name: Build
+        run: |
+          mkdir -p build/couch-quorum
+          "$RUNNER_TEMP/godot" --headless --path . --import
+          "$RUNNER_TEMP/godot" --headless --path . --export-release "Steam Deck"
+          test -s build/couch-quorum/couch-quorum.x86_64
+          cp LICENSE build/couch-quorum/
+          cp licenses/* build/couch-quorum/
+          cp brand/fonts/OFL.txt build/couch-quorum/montserrat-OFL.txt
+          tar -C build -czf couch-quorum-linux-x86_64.tar.gz couch-quorum
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" couch-quorum-linux-x86_64.tar.gz --title "Couch Quorum $GITHUB_REF_NAME" --notes-file .github/release-notes.md

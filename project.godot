@@ -1,0 +1,28 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="Couch Quorum"
+config/icon="res://brand/icon.svg"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="party-launcher"
+run/main_scene="res://scenes/main.tscn"
+run/low_processor_mode=true
+config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=800
+window/size/mode=3
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/dpi/allow_hidpi=true
+display_server/driver.linuxbsd="wayland"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.063, 0.137, 0.122, 1)

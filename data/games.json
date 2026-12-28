@@ -1,0 +1,2023 @@
+{
+ "version": 1,
+ "games": [
+  {
+   "id": "you-dont-know-jack-2015",
+   "title": "You Don't Know Jack 2015",
+   "min_players": 1,
+   "max_players": 4,
+   "minutes": 20,
+   "types": [
+    "trivia"
+   ],
+   "features": [
+    "singlePlayer"
+   ],
+   "tags": [],
+   "installs": [
+    {
+     "appid": 331670,
+     "product": "Party Pack",
+     "path": "games/YDKJ2015/YDKJ2015.swf",
+     "still": 2.5
+    }
+   ]
+  },
+  {
+   "id": "drawful",
+   "title": "Drawful",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 15,
+   "types": [
+    "drawing"
+   ],
+   "features": [],
+   "tags": [
+    "deception"
+   ],
+   "installs": [
+    {
+     "appid": 331670,
+     "product": "Party Pack",
+     "path": "games/Drawful/Drawful.swf",
+     "still": 2.4
+    }
+   ]
+  },
+  {
+   "id": "word-spud",
+   "title": "Word Spud",
+   "min_players": 2,
+   "max_players": 8,
+   "minutes": 15,
+   "types": [
+    "writing"
+   ],
+   "features": [
+    "dropInDropOut"
+   ],
+   "tags": [
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 331670,
+     "product": "Party Pack",
+     "path": "games/WordSpud/WordSpud.swf",
+     "still": 3.0
+    }
+   ]
+  },
+  {
+   "id": "lie-swatter",
+   "title": "Lie Swatter",
+   "min_players": 1,
+   "max_players": 100,
+   "minutes": 15,
+   "types": [
+    "trivia"
+   ],
+   "features": [
+    "singlePlayer",
+    "dropInDropOut"
+   ],
+   "tags": [],
+   "installs": [
+    {
+     "appid": 331670,
+     "product": "Party Pack",
+     "path": "games/LieSwatterParty/LieSwatterParty.swf",
+     "still": 2.4
+    }
+   ]
+  },
+  {
+   "id": "fibbage-xl",
+   "title": "Fibbage XL",
+   "min_players": 2,
+   "max_players": 8,
+   "minutes": 15,
+   "types": [
+    "trivia"
+   ],
+   "features": [],
+   "tags": [
+    "deception",
+    "writing"
+   ],
+   "installs": [
+    {
+     "appid": 331670,
+     "product": "Party Pack",
+     "path": "games/FibbageXL/FibbageXL.swf",
+     "still": 2.5
+    },
+    {
+     "appid": 448080,
+     "product": "Fibbage XL",
+     "path": "FibbageXL.swf"
+    }
+   ]
+  },
+  {
+   "id": "fibbage-2",
+   "title": "Fibbage 2",
+   "min_players": 2,
+   "max_players": 8,
+   "minutes": 15,
+   "types": [
+    "trivia"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly"
+   ],
+   "tags": [
+    "deception",
+    "writing"
+   ],
+   "installs": [
+    {
+     "appid": 397460,
+     "product": "Party Pack 2",
+     "path": "games/Fibbage2/Fibbage2.swf",
+     "still": 1.8
+    }
+   ]
+  },
+  {
+   "id": "earwax",
+   "title": "Earwax",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 15,
+   "types": [
+    "sound"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly"
+   ],
+   "tags": [
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 397460,
+     "product": "Party Pack 2",
+     "path": "games/Earwax/Earwax.swf",
+     "still": 7.3
+    }
+   ]
+  },
+  {
+   "id": "bidiots",
+   "title": "Bidiots",
+   "min_players": 3,
+   "max_players": 6,
+   "minutes": 15,
+   "types": [
+    "drawing"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly"
+   ],
+   "tags": [],
+   "installs": [
+    {
+     "appid": 397460,
+     "product": "Party Pack 2",
+     "path": "games/Auction/Auction.swf",
+     "still": 2.5
+    }
+   ]
+  },
+  {
+   "id": "bomb-corp",
+   "title": "Bomb Corp",
+   "min_players": 1,
+   "max_players": 4,
+   "minutes": 15,
+   "types": [
+    "puzzle"
+   ],
+   "features": [
+    "singlePlayer",
+    "audience",
+    "familyFriendly"
+   ],
+   "tags": [],
+   "installs": [
+    {
+     "appid": 397460,
+     "product": "Party Pack 2",
+     "path": "games/BombInterns/BombInterns.swf",
+     "still": 1.8
+    }
+   ]
+  },
+  {
+   "id": "quiplash",
+   "title": "Quiplash",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 15,
+   "types": [
+    "writing"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly"
+   ],
+   "tags": [
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 397460,
+     "product": "Party Pack 2",
+     "path": "games/QuiplashXL/QuiplashXL.swf",
+     "still": 2.3
+    },
+    {
+     "appid": 351510,
+     "product": "Quiplash",
+     "path": "Quiplash.swf"
+    }
+   ]
+  },
+  {
+   "id": "fakin-it",
+   "title": "Fakin' It",
+   "min_players": 3,
+   "max_players": 6,
+   "minutes": 15,
+   "types": [
+    "deception"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly"
+   ],
+   "tags": [
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 434170,
+     "product": "Party Pack 3",
+     "path": "games/FakinIt/FakinIt.swf",
+     "still": 2.5
+    }
+   ]
+  },
+  {
+   "id": "tee-k-o",
+   "title": "Tee K.O.",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 30,
+   "types": [
+    "drawing"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "customMerch",
+    "subtitles",
+    "reducedMotion",
+    "passwords",
+    "shareables",
+    "moderation"
+   ],
+   "tags": [
+    "writing",
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 434170,
+     "product": "Party Pack 3",
+     "path": "games/AwShirt/AwShirt.swf",
+     "still": 4.5
+    },
+    {
+     "appid": 1755580,
+     "product": "Party Starter",
+     "path": "games/AwShirt/AwShirt.swf"
+    }
+   ]
+  },
+  {
+   "id": "quiplash-2",
+   "title": "Quiplash 2",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 15,
+   "types": [
+    "writing"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "shareables"
+   ],
+   "tags": [
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 434170,
+     "product": "Party Pack 3",
+     "path": "games/Quiplash2/Quiplash2.swf",
+     "still": 4.2
+    }
+   ]
+  },
+  {
+   "id": "trivia-murder-party",
+   "title": "Trivia Murder Party",
+   "min_players": 1,
+   "max_players": 8,
+   "minutes": 15,
+   "types": [
+    "trivia"
+   ],
+   "features": [
+    "singlePlayer",
+    "audience",
+    "shareables"
+   ],
+   "tags": [
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 434170,
+     "product": "Party Pack 3",
+     "path": "games/triviadeath/TriviaDeath.swf",
+     "still": 2.5
+    }
+   ]
+  },
+  {
+   "id": "guesspionage",
+   "title": "Guesspionage",
+   "min_players": 2,
+   "max_players": 8,
+   "minutes": 15,
+   "types": [
+    "trivia"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly"
+   ],
+   "tags": [
+    "trivia"
+   ],
+   "installs": [
+    {
+     "appid": 434170,
+     "product": "Party Pack 3",
+     "path": "games/PollPosition/PollPosition.swf",
+     "still": 2.0
+    }
+   ]
+  },
+  {
+   "id": "fibbage-3",
+   "title": "Fibbage 3",
+   "min_players": 2,
+   "max_players": 8,
+   "minutes": 15,
+   "types": [
+    "trivia"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "shareables"
+   ],
+   "tags": [
+    "deception",
+    "writing",
+    "fillInTheBlank"
+   ],
+   "installs": [
+    {
+     "appid": 610180,
+     "product": "Party Pack 4",
+     "path": "games/Fibbage3/Fibbage3.swf",
+     "still": 5.7
+    }
+   ]
+  },
+  {
+   "id": "survive-the-internet",
+   "title": "Survive the Internet",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 20,
+   "types": [
+    "writing"
+   ],
+   "features": [
+    "audience",
+    "shareables",
+    "familyFriendly"
+   ],
+   "tags": [
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 610180,
+     "product": "Party Pack 4",
+     "path": "games/SurviveTheInternet/SurviveTheInternet.swf",
+     "still": 5.4
+    }
+   ]
+  },
+  {
+   "id": "monster-seeking-monster",
+   "title": "Monster Seeking Monster",
+   "min_players": 3,
+   "max_players": 7,
+   "minutes": 15,
+   "types": [
+    "strategy",
+    "rolePlay"
+   ],
+   "features": [
+    "audience",
+    "shareables"
+   ],
+   "tags": [],
+   "installs": [
+    {
+     "appid": 610180,
+     "product": "Party Pack 4",
+     "path": "games/MonsterMingle/MonsterMingle.swf",
+     "still": 2.5
+    }
+   ]
+  },
+  {
+   "id": "bracketeering",
+   "title": "Bracketeering",
+   "min_players": 3,
+   "max_players": 16,
+   "minutes": 15,
+   "types": [
+    "writing"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "shareables"
+   ],
+   "tags": [
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 610180,
+     "product": "Party Pack 4",
+     "path": "games/Bracketeering/Bracketeering.swf",
+     "still": 2.4
+    }
+   ]
+  },
+  {
+   "id": "civic-doodle",
+   "title": "Civic Doodle",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 20,
+   "types": [
+    "drawing"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "customMerch",
+    "shareables"
+   ],
+   "tags": [
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 610180,
+     "product": "Party Pack 4",
+     "path": "games/Overdrawn/Overdrawn.swf",
+     "still": 12.6
+    }
+   ]
+  },
+  {
+   "id": "you-dont-know-jack-full-stream",
+   "title": "You Don't Know Jack: Full Stream",
+   "min_players": 1,
+   "max_players": 8,
+   "minutes": 15,
+   "types": [
+    "trivia"
+   ],
+   "features": [
+    "singlePlayer",
+    "audience",
+    "shareables"
+   ],
+   "tags": [],
+   "installs": [
+    {
+     "appid": 774461,
+     "product": "Party Pack 5",
+     "path": "games/YDKJ2018/YDKJ2018.swf",
+     "still": 2.5
+    }
+   ]
+  },
+  {
+   "id": "split-the-room",
+   "title": "Split the Room",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 15,
+   "types": [
+    "writing"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "shareables"
+   ],
+   "tags": [
+    "voting",
+    "fillInTheBlank"
+   ],
+   "installs": [
+    {
+     "appid": 774461,
+     "product": "Party Pack 5",
+     "path": "games/SplitTheRoom/SplitTheRoom.swf",
+     "still": 36.9
+    }
+   ]
+  },
+  {
+   "id": "mad-verse-city",
+   "title": "Mad Verse City",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 15,
+   "types": [
+    "writing",
+    "sound"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "shareables"
+   ],
+   "tags": [
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 774461,
+     "product": "Party Pack 5",
+     "path": "games/RapBattle/RapBattle.swf",
+     "still": 0.69
+    }
+   ]
+  },
+  {
+   "id": "zeeple-dome",
+   "title": "Zeeple Dome",
+   "min_players": 1,
+   "max_players": 6,
+   "minutes": 10,
+   "types": [
+    "action"
+   ],
+   "features": [
+    "singlePlayer",
+    "familyFriendly",
+    "teamWork",
+    "shareables"
+   ],
+   "tags": [],
+   "installs": [
+    {
+     "appid": 774461,
+     "product": "Party Pack 5",
+     "path": "games/SlingShoot/SlingShoot.swf",
+     "still": 2.1
+    }
+   ]
+  },
+  {
+   "id": "patently-stupid",
+   "title": "Patently Stupid",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 20,
+   "types": [
+    "drawing",
+    "speaking"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "customMerch",
+    "shareables"
+   ],
+   "tags": [
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 774461,
+     "product": "Party Pack 5",
+     "path": "games/PatentlyStupid/PatentlyStupid.swf",
+     "still": 2.2
+    }
+   ]
+  },
+  {
+   "id": "trivia-murder-party-2",
+   "title": "Trivia Murder Party 2",
+   "min_players": 1,
+   "max_players": 8,
+   "minutes": 15,
+   "types": [
+    "trivia",
+    "strategy"
+   ],
+   "features": [
+    "singlePlayer",
+    "audience",
+    "subtitles",
+    "usCentric",
+    "passwords",
+    "shareables"
+   ],
+   "tags": [
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 1005300,
+     "product": "Party Pack 6",
+     "path": "games/TriviaDeath2/TriviaDeath2.swf",
+     "still": 2.5
+    },
+    {
+     "appid": 1755580,
+     "product": "Party Starter",
+     "path": "games/triviadeath2/triviadeath2.swf"
+    }
+   ]
+  },
+  {
+   "id": "role-models",
+   "title": "Role Models",
+   "min_players": 3,
+   "max_players": 6,
+   "minutes": 15,
+   "types": [
+    "strategy",
+    "rolePlay"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "customMerch",
+    "subtitles",
+    "reducedMotion",
+    "passwords",
+    "shareables"
+   ],
+   "tags": [
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 1005300,
+     "product": "Party Pack 6",
+     "path": "games/RoleModels/RoleModels.swf",
+     "still": 3.6
+    }
+   ]
+  },
+  {
+   "id": "joke-boat",
+   "title": "Joke Boat",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 15,
+   "types": [
+    "writing",
+    "speaking"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "subtitles",
+    "passwords",
+    "shareables"
+   ],
+   "tags": [
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 1005300,
+     "product": "Party Pack 6",
+     "path": "games/Jokeboat/Jokeboat.swf",
+     "still": 2.1
+    }
+   ]
+  },
+  {
+   "id": "dictionarium",
+   "title": "Dictionarium",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 10,
+   "types": [
+    "writing"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "subtitles",
+    "passwords",
+    "shareables"
+   ],
+   "tags": [],
+   "installs": [
+    {
+     "appid": 1005300,
+     "product": "Party Pack 6",
+     "path": "games/Ridictionary/Ridictionary.swf",
+     "still": 1.6
+    }
+   ]
+  },
+  {
+   "id": "push-the-button",
+   "title": "Push the Button",
+   "min_players": 4,
+   "max_players": 10,
+   "minutes": 20,
+   "types": [
+    "deception",
+    "writing",
+    "drawing"
+   ],
+   "features": [
+    "familyFriendly",
+    "subtitles",
+    "passwords",
+    "teamWork",
+    "shareables"
+   ],
+   "tags": [
+    "speaking"
+   ],
+   "installs": [
+    {
+     "appid": 1005300,
+     "product": "Party Pack 6",
+     "path": "games/PushTheButton/PushTheButton.swf",
+     "still": 3.4
+    }
+   ]
+  },
+  {
+   "id": "talking-points",
+   "title": "Talking Points",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 20,
+   "types": [
+    "speaking"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "subtitles",
+    "reducedMotion",
+    "moderation",
+    "passwords",
+    "shareables"
+   ],
+   "tags": [],
+   "installs": [
+    {
+     "appid": 1211630,
+     "product": "Party Pack 7",
+     "path": "games/JackboxTalks/JackboxTalks.swf",
+     "still": 2.5
+    }
+   ]
+  },
+  {
+   "id": "quiplash-3",
+   "title": "Quiplash 3",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 15,
+   "types": [
+    "writing"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "reducedMotion",
+    "moderation",
+    "passwords",
+    "shareables",
+    "subtitles"
+   ],
+   "tags": [
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 1211630,
+     "product": "Party Pack 7",
+     "path": "games/Quiplash3/Quiplash3.swf",
+     "still": 3.0
+    },
+    {
+     "appid": 1755580,
+     "product": "Party Starter",
+     "path": "games/Quiplash3/Quiplash3.swf"
+    }
+   ]
+  },
+  {
+   "id": "the-devils-and-the-details",
+   "title": "The Devils and the Details",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 15,
+   "types": [
+    "puzzle",
+    "strategy",
+    "rolePlay"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "usCentric",
+    "teamWork",
+    "subtitles",
+    "reducedMotion",
+    "passwords",
+    "shareables"
+   ],
+   "tags": [],
+   "installs": [
+    {
+     "appid": 1211630,
+     "product": "Party Pack 7",
+     "path": "games/Everyday/Everyday.swf",
+     "still": 19.4
+    }
+   ]
+  },
+  {
+   "id": "champd-up",
+   "title": "Champ'd Up",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 20,
+   "types": [
+    "drawing",
+    "writing"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "usCentric",
+    "customMerch",
+    "subtitles",
+    "reducedMotion",
+    "passwords",
+    "moderation",
+    "shareables"
+   ],
+   "tags": [
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 1211630,
+     "product": "Party Pack 7",
+     "path": "games/WorldChampions/WorldChampions.swf",
+     "still": 2.5
+    }
+   ]
+  },
+  {
+   "id": "blather-round",
+   "title": "Blather 'Round",
+   "min_players": 2,
+   "max_players": 6,
+   "minutes": 15,
+   "types": [
+    "trivia",
+    "writing"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "usCentric",
+    "subtitles",
+    "moderation",
+    "passwords",
+    "shareables"
+   ],
+   "tags": [
+    "fillInTheBlank"
+   ],
+   "installs": [
+    {
+     "appid": 1211630,
+     "product": "Party Pack 7",
+     "path": "games/BlankyBlank/BlankyBlank.swf",
+     "still": 2.5
+    }
+   ]
+  },
+  {
+   "id": "job-job",
+   "title": "Job Job",
+   "min_players": 3,
+   "max_players": 10,
+   "minutes": 20,
+   "types": [
+    "writing"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "customMerch",
+    "subtitles",
+    "moderation",
+    "passwords",
+    "shareables"
+   ],
+   "tags": [
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 1552350,
+     "product": "Party Pack 8",
+     "path": "games/JobGame/JobGame.swf",
+     "still": 2.8
+    }
+   ]
+  },
+  {
+   "id": "drawful-animate",
+   "title": "Drawful Animate",
+   "min_players": 3,
+   "max_players": 10,
+   "minutes": 15,
+   "types": [
+    "drawing"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "usCentric",
+    "subtitles",
+    "moderation",
+    "passwords",
+    "shareables"
+   ],
+   "tags": [
+    "deception"
+   ],
+   "installs": [
+    {
+     "appid": 1552350,
+     "product": "Party Pack 8",
+     "path": "games/DrawfulAnimate/DrawfulAnimate.swf",
+     "still": 2.0
+    }
+   ]
+  },
+  {
+   "id": "the-wheel-of-enormous-proportions",
+   "title": "The Wheel of Enormous Proportions",
+   "min_players": 2,
+   "max_players": 8,
+   "minutes": 15,
+   "types": [
+    "trivia"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "usCentric",
+    "subtitles",
+    "moderation",
+    "passwords",
+    "shareables"
+   ],
+   "tags": [],
+   "installs": [
+    {
+     "appid": 1552350,
+     "product": "Party Pack 8",
+     "path": "games/TheWheel/TheWheel.swf",
+     "still": 1.1
+    }
+   ]
+  },
+  {
+   "id": "the-poll-mine",
+   "title": "The Poll Mine",
+   "min_players": 2,
+   "max_players": 10,
+   "minutes": 15,
+   "types": [
+    "strategy"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "usCentric",
+    "subtitles",
+    "passwords",
+    "teamWork",
+    "shareables"
+   ],
+   "tags": [
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 1552350,
+     "product": "Party Pack 8",
+     "path": "games/SurveyBomb/SurveyBomb.swf",
+     "still": 1.6
+    }
+   ]
+  },
+  {
+   "id": "weapons-drawn",
+   "title": "Weapons Drawn",
+   "min_players": 4,
+   "max_players": 8,
+   "minutes": 20,
+   "types": [
+    "deception",
+    "drawing"
+   ],
+   "features": [
+    "audience",
+    "subtitles",
+    "passwords",
+    "moderation",
+    "shareables"
+   ],
+   "tags": [
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 1552350,
+     "product": "Party Pack 8",
+     "path": "games/MurderDetectives/MurderDetectives.swf",
+     "still": 8.6
+    }
+   ]
+  },
+  {
+   "id": "fibbage-4",
+   "title": "Fibbage 4",
+   "min_players": 2,
+   "max_players": 8,
+   "minutes": 20,
+   "types": [
+    "trivia"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "moderation",
+    "usCentric",
+    "subtitles",
+    "passwords",
+    "shareables"
+   ],
+   "tags": [
+    "deception",
+    "fillInTheBlank",
+    "writing"
+   ],
+   "installs": [
+    {
+     "appid": 1850960,
+     "product": "Party Pack 9",
+     "path": "games/Fibbage4/Fibbage4.swf",
+     "still": 0.15
+    }
+   ]
+  },
+  {
+   "id": "roomerang",
+   "title": "Roomerang",
+   "min_players": 4,
+   "max_players": 9,
+   "minutes": 30,
+   "types": [
+    "writing",
+    "rolePlay"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "moderation",
+    "usCentric",
+    "subtitles",
+    "passwords",
+    "shareables"
+   ],
+   "tags": [
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 1850960,
+     "product": "Party Pack 9",
+     "path": "games/MakeFriends/MakeFriends.swf",
+     "still": 0.2
+    }
+   ]
+  },
+  {
+   "id": "junktopia",
+   "title": "Junktopia",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 20,
+   "types": [
+    "speaking",
+    "writing"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "moderation",
+    "usCentric",
+    "subtitles",
+    "passwords",
+    "shareables"
+   ],
+   "tags": [
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 1850960,
+     "product": "Party Pack 9",
+     "path": "games/AntiqueGame/AntiqueGame.swf",
+     "still": 0.3
+    }
+   ]
+  },
+  {
+   "id": "nonsensory",
+   "title": "Nonsensory",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 25,
+   "types": [
+    "drawing",
+    "writing"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "moderation",
+    "usCentric",
+    "subtitles",
+    "reducedMotion",
+    "passwords",
+    "shareables"
+   ],
+   "tags": [
+    "voting",
+    "art",
+    "visual"
+   ],
+   "installs": [
+    {
+     "appid": 1850960,
+     "product": "Party Pack 9",
+     "path": "games/RangeGame/RangeGame.swf",
+     "still": 0.3
+    }
+   ]
+  },
+  {
+   "id": "quixort",
+   "title": "Quixort",
+   "min_players": 1,
+   "max_players": 10,
+   "minutes": 20,
+   "types": [
+    "trivia",
+    "action"
+   ],
+   "features": [
+    "teamWork",
+    "singlePlayer",
+    "audience",
+    "familyFriendly",
+    "moderation",
+    "usCentric",
+    "subtitles",
+    "reducedMotion",
+    "passwords",
+    "shareables"
+   ],
+   "tags": [
+    "strategy"
+   ],
+   "installs": [
+    {
+     "appid": 1850960,
+     "product": "Party Pack 9",
+     "path": "games/Lineup/Lineup.swf",
+     "still": 0.3
+    }
+   ]
+  },
+  {
+   "id": "tee-k-o-2",
+   "title": "Tee K.O. 2",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 20,
+   "types": [
+    "drawing"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "moderation",
+    "usCentric",
+    "customMerch",
+    "subtitles",
+    "reducedMotion",
+    "passwords",
+    "shareables"
+   ],
+   "tags": [
+    "writing",
+    "voting",
+    "fighting",
+    "art",
+    "visual"
+   ],
+   "installs": [
+    {
+     "appid": 2216830,
+     "product": "Party Pack 10",
+     "path": "games/AwShirt2/AwShirt2.swf",
+     "still": 0.12
+    }
+   ]
+  },
+  {
+   "id": "dodo-re-mi",
+   "title": "Dodo Re Mi",
+   "min_players": 1,
+   "max_players": 9,
+   "minutes": 5,
+   "types": [
+    "sound",
+    "action"
+   ],
+   "features": [
+    "teamWork",
+    "singlePlayer",
+    "dropInDropOut",
+    "audience",
+    "familyFriendly",
+    "moderation",
+    "usCentric",
+    "subtitles",
+    "reducedMotion",
+    "passwords",
+    "shareables"
+   ],
+   "tags": [
+    "music",
+    "rhythm"
+   ],
+   "installs": [
+    {
+     "appid": 2216830,
+     "product": "Party Pack 10",
+     "path": "games/NopusOpus/NopusOpus.swf",
+     "still": 0.12
+    }
+   ]
+  },
+  {
+   "id": "fixytext",
+   "title": "FixyText",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 15,
+   "types": [
+    "writing"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "moderation",
+    "teamWork",
+    "usCentric",
+    "subtitles",
+    "passwords",
+    "shareables"
+   ],
+   "tags": [
+    "voting",
+    "typing"
+   ],
+   "installs": [
+    {
+     "appid": 2216830,
+     "product": "Party Pack 10",
+     "path": "games/RiskyText/RiskyText.swf",
+     "still": 0.14
+    }
+   ]
+  },
+  {
+   "id": "timejinx",
+   "title": "Timejinx",
+   "min_players": 1,
+   "max_players": 8,
+   "minutes": 20,
+   "types": [
+    "trivia"
+   ],
+   "features": [
+    "singlePlayer",
+    "audience",
+    "familyFriendly",
+    "usCentric",
+    "moderation",
+    "subtitles",
+    "reducedMotion",
+    "passwords",
+    "shareables"
+   ],
+   "tags": [],
+   "installs": [
+    {
+     "appid": 2216830,
+     "product": "Party Pack 10",
+     "path": "games/TimeTrivia/TimeTrivia.swf",
+     "still": 0.12
+    }
+   ]
+  },
+  {
+   "id": "hypnotorious",
+   "title": "Hypnotorious",
+   "min_players": 4,
+   "max_players": 8,
+   "minutes": 20,
+   "types": [
+    "deception"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "moderation",
+    "usCentric",
+    "subtitles",
+    "shareables"
+   ],
+   "tags": [
+    "writing",
+    "mystery"
+   ],
+   "installs": [
+    {
+     "appid": 2216830,
+     "product": "Party Pack 10",
+     "path": "games/Strangers/Strangers.swf",
+     "still": 0.12
+    }
+   ]
+  },
+  {
+   "id": "fakin-it-all-night-long",
+   "title": "Fakin' It All Night Long",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 25,
+   "types": [
+    "deception"
+   ],
+   "features": [
+    "audience",
+    "passwords",
+    "moderation",
+    "subtitles",
+    "shareables",
+    "mature"
+   ],
+   "tags": [
+    "mature"
+   ],
+   "installs": [
+    {
+     "appid": 2652,
+     "product": "Naughty Pack",
+     "path": "games/FakinIt2/FakinIt2.swf"
+    }
+   ]
+  },
+  {
+   "id": "dirty-drawful",
+   "title": "Dirty Drawful",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 20,
+   "types": [
+    "drawing"
+   ],
+   "features": [
+    "audience",
+    "passwords",
+    "moderation",
+    "subtitles",
+    "shareables",
+    "mature"
+   ],
+   "tags": [
+    "mature",
+    "deception"
+   ],
+   "installs": [
+    {
+     "appid": 2652,
+     "product": "Naughty Pack",
+     "path": "games/Drawful3/Drawful3.swf"
+    }
+   ]
+  },
+  {
+   "id": "let-me-finish",
+   "title": "Let Me Finish",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 15,
+   "types": [
+    "drawing",
+    "speaking"
+   ],
+   "features": [
+    "audience",
+    "passwords",
+    "moderation",
+    "subtitles",
+    "shareables",
+    "mature"
+   ],
+   "tags": [
+    "mature"
+   ],
+   "installs": [
+    {
+     "appid": 2652,
+     "product": "Naughty Pack",
+     "path": "games/CAPTCHA/CAPTCHA.swf"
+    }
+   ]
+  },
+  {
+   "id": "quiplash-2-interlashional",
+   "title": "Quiplash 2 InterLASHional",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 15,
+   "types": [
+    "writing"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "subtitles",
+    "usCentric",
+    "passwords",
+    "shareables"
+   ],
+   "tags": [],
+   "installs": [
+    {
+     "appid": 1111940,
+     "product": "Quiplash 2 InterLASHional",
+     "path": "Quiplash2.swf"
+    }
+   ]
+  },
+  {
+   "id": "drawful-2",
+   "title": "Drawful 2",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 25,
+   "types": [
+    "drawing"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "customMerch",
+    "shareables"
+   ],
+   "tags": [],
+   "installs": [
+    {
+     "appid": 442070,
+     "product": "Drawful 2",
+     "path": "Drawful2.swf"
+    }
+   ]
+  },
+  {
+   "id": "the-jackbox-survey-scramble",
+   "title": "The Jackbox Survey Scramble",
+   "min_players": 2,
+   "max_players": 10,
+   "minutes": 15,
+   "types": [
+    "trivia"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "shareables",
+    "dropInDropOut",
+    "familyFriendly",
+    "kicking",
+    "moderation",
+    "passwords",
+    "reducedMotion",
+    "subtitles",
+    "teamWork",
+    "usCentric"
+   ],
+   "tags": [],
+   "installs": [
+    {
+     "appid": 2948640,
+     "product": "Survey Scramble",
+     "path": "games/BigSurvey/BigSurvey.swf"
+    }
+   ]
+  },
+  {
+   "id": "doominate",
+   "title": "Doominate",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 20,
+   "types": [
+    "writing"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "kicking",
+    "moderation",
+    "passwords",
+    "reducedMotion",
+    "shareables",
+    "subtitles",
+    "usCentric"
+   ],
+   "tags": [
+    "fillInTheBlank",
+    "typing",
+    "voting",
+    "writing"
+   ],
+   "installs": [
+    {
+     "appid": 3364070,
+     "product": "Party Pack 11",
+     "path": "games/YouRuinedIt/YouRuinedIt.swf",
+     "still": 1.0
+    }
+   ]
+  },
+  {
+   "id": "legends-of-trivia",
+   "title": "Legends of Trivia",
+   "min_players": 1,
+   "max_players": 6,
+   "minutes": 20,
+   "types": [
+    "trivia"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "kicking",
+    "moderation",
+    "passwords",
+    "reducedMotion",
+    "singlePlayer",
+    "subtitles",
+    "teamWork",
+    "usCentric"
+   ],
+   "tags": [
+    "trivia"
+   ],
+   "installs": [
+    {
+     "appid": 3364070,
+     "product": "Party Pack 11",
+     "path": "games/TriviaRPG/TriviaRPG.swf",
+     "still": 1.0
+    }
+   ]
+  },
+  {
+   "id": "hear-say",
+   "title": "Hear Say",
+   "min_players": 2,
+   "max_players": 8,
+   "minutes": 15,
+   "types": [
+    "sound",
+    "speaking"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "kicking",
+    "moderation",
+    "passwords",
+    "reducedMotion",
+    "shareables",
+    "subtitles",
+    "usCentric"
+   ],
+   "tags": [
+    "speaking",
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 3364070,
+     "product": "Party Pack 11",
+     "path": "games/MicGame/MicGame.swf",
+     "still": 1.0
+    }
+   ]
+  },
+  {
+   "id": "cookie-haus",
+   "title": "Cookie Haus",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 20,
+   "types": [
+    "drawing",
+    "writing"
+   ],
+   "features": [
+    "audience",
+    "customMerch",
+    "familyFriendly",
+    "kicking",
+    "moderation",
+    "passwords",
+    "reducedMotion",
+    "shareables",
+    "subtitles",
+    "usCentric"
+   ],
+   "tags": [
+    "art",
+    "fillInTheBlank",
+    "typing",
+    "visual",
+    "voting",
+    "writing"
+   ],
+   "installs": [
+    {
+     "appid": 3364070,
+     "product": "Party Pack 11",
+     "path": "games/CookiesGame/CookiesGame.swf",
+     "still": 1.0
+    }
+   ]
+  },
+  {
+   "id": "suspectives",
+   "title": "Suspectives",
+   "min_players": 4,
+   "max_players": 8,
+   "minutes": 15,
+   "types": [
+    "deception",
+    "rolePlay"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "kicking",
+    "moderation",
+    "passwords",
+    "reducedMotion",
+    "shareables",
+    "subtitles",
+    "usCentric"
+   ],
+   "tags": [
+    "deception",
+    "fillInTheBlank",
+    "mystery",
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 3364070,
+     "product": "Party Pack 11",
+     "path": "games/DirtyDetectives/DirtyDetectives.swf",
+     "still": 1.0
+    }
+   ]
+  },
+  {
+   "id": "we-forgot-a-card",
+   "title": "We Forgot a Card!",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 20,
+   "types": [
+    "writing"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "customMerch",
+    "kicking",
+    "moderation",
+    "passwords",
+    "reducedMotion",
+    "subtitles",
+    "usCentric"
+   ],
+   "tags": [
+    "art",
+    "visual",
+    "writing",
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 4199960,
+     "product": "Party Pack 12",
+     "path": "games/GratingCards/GratingCards.swf",
+     "still": 20.2
+    }
+   ]
+  },
+  {
+   "id": "megapals",
+   "title": "MegaPals",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 20,
+   "types": [
+    "writing"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "kicking",
+    "moderation",
+    "passwords",
+    "reducedMotion",
+    "subtitles",
+    "usCentric"
+   ],
+   "tags": [
+    "typing",
+    "writing",
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 4199960,
+     "product": "Party Pack 12",
+     "path": "games/MegaFriends/MegaFriends.swf",
+     "still": 42.4
+    }
+   ]
+  },
+  {
+   "id": "debate-and-switch",
+   "title": "Debate and Switch",
+   "min_players": 2,
+   "max_players": 8,
+   "minutes": 20,
+   "types": [
+    "speaking"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "kicking",
+    "moderation",
+    "passwords",
+    "subtitles",
+    "usCentric"
+   ],
+   "tags": [
+    "speaking",
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 4199960,
+     "product": "Party Pack 12",
+     "path": "games/Debate/Debate.swf",
+     "still": 24.2
+    }
+   ]
+  },
+  {
+   "id": "hyperface",
+   "title": "Hyperface",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 20,
+   "types": [
+    "drawing"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "kicking",
+    "moderation",
+    "passwords",
+    "shareables",
+    "subtitles",
+    "usCentric"
+   ],
+   "tags": [
+    "art",
+    "visual",
+    "voting"
+   ],
+   "installs": [
+    {
+     "appid": 4199960,
+     "product": "Party Pack 12",
+     "path": "games/ReactionGame/ReactionGame.swf",
+     "still": 19.8
+    }
+   ]
+  },
+  {
+   "id": "idol-factions",
+   "title": "Idol Factions",
+   "min_players": 2,
+   "max_players": 8,
+   "minutes": 15,
+   "types": [
+    "trivia",
+    "action"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "kicking",
+    "passwords",
+    "reducedMotion",
+    "subtitles",
+    "teamWork",
+    "usCentric"
+   ],
+   "tags": [
+    "strategy",
+    "trivia"
+   ],
+   "installs": [
+    {
+     "appid": 4199960,
+     "product": "Party Pack 12",
+     "path": "games/WordProcessing/WordProcessing.swf",
+     "still": 0.6
+    }
+   ]
+  },
+  {
+   "id": "trivia-murder-party-3",
+   "title": "Trivia Murder Party 3",
+   "min_players": 1,
+   "max_players": 8,
+   "minutes": 20,
+   "types": [
+    "trivia",
+    "strategy"
+   ],
+   "features": [
+    "audience",
+    "familyFriendly",
+    "usCentric",
+    "subtitles",
+    "passwords",
+    "singlePlayer"
+   ],
+   "tags": [
+    "trivia",
+    "strategy"
+   ],
+   "installs": [
+    {
+     "appid": 3048060,
+     "product": "Trivia Murder Party 3",
+     "path": ""
+    }
+   ]
+  },
+  {
+   "id": "fakin-it-xl",
+   "title": "Fakin' It XL",
+   "min_players": 3,
+   "max_players": 8,
+   "minutes": 25,
+   "types": [
+    "deception"
+   ],
+   "features": [
+    "audience",
+    "passwords",
+    "moderation",
+    "subtitles",
+    "shareables"
+   ],
+   "tags": [],
+   "installs": [
+    {
+     "appid": 5054700,
+     "product": "Fakin' It XL",
+     "path": "games/FakinItXL/FakinItXL.swf"
+    }
+   ]
+  },
+  {
+   "id": "my-arms-are-longer-now",
+   "title": "My Arms Are Longer Now",
+   "min_players": 1,
+   "max_players": 1,
+   "minutes": 30,
+   "types": [
+    "action",
+    "puzzle"
+   ],
+   "features": [
+    "subtitles",
+    "singlePlayer"
+   ],
+   "tags": [],
+   "installs": [
+    {
+     "appid": 2646170,
+     "product": "My Arms Are Longer Now",
+     "path": ""
+    }
+   ]
+  }
+ ]
+}
