@@ -36,6 +36,8 @@ jobs:
           cp LICENSE build/couch-quorum/
           cp licenses/* build/couch-quorum/
           cp brand/fonts/OFL.txt build/couch-quorum/montserrat-OFL.txt
+          mkdir build/couch-quorum/steam-artwork
+          cp library-art/*.png build/couch-quorum/steam-artwork/
           tar -C build -czf couch-quorum-linux-x86_64.tar.gz couch-quorum
       - name: Publish
         env:

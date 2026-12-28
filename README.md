@@ -18,6 +18,18 @@ you have installed.
    `Applications/couch-quorum/couch-quorum.x86_64`.
 3. On a Deck, return to Game Mode. It is in the library under Non-Steam.
 
+### Library artwork
+
+The download includes artwork in `Applications/couch-quorum/steam-artwork`
+(`library-art/` in this repository). In Steam's Desktop Mode library:
+
+- **Cover:** right-click Couch Quorum > Manage > Set custom artwork > `capsule.png`
+- **Banner:** open its page, right-click the banner > Set Custom Background > `hero.png`
+- **Logo:** right-click the banner again > Set Custom Logo > `logo.png`
+- **Wide cover:** when it is first under Recent Games on the library home,
+  right-click it there > Manage > Set custom artwork > `wide.png`
+- **Icon:** Properties > click the square beside the name > `icon.png`
+
 Not yet tested on a real Steam Deck. A "Can't connect to a Wayland display"
 message at startup is harmless: the app then uses X11.
 
@@ -58,6 +70,7 @@ Run from source (Godot 4.7+). Add `-- --windowed` for a window instead of fullsc
   (needs `ffmpeg`; falls back to pack art). `still` in `games.json` is the time in seconds.
 - `scripts/pack_art.gd`: reads pack art from your Steam install; none is bundled.
 - `scripts/main.gd`, `scripts/game_card.gd`: the interface.
+- `library-art/make.py`: draws the Steam library artwork (needs Pillow).
 
 Tests (neither launches a game):
 
