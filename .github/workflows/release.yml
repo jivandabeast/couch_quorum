@@ -12,6 +12,9 @@ jobs:
       GODOT: 4.7.1
     steps:
       - uses: actions/checkout@v4
+      - name: Check the version
+        # The app compares this number with the latest tag to find updates.
+        run: grep -qx "config/version=\"${GITHUB_REF_NAME#v}\"" project.godot
       - name: Get Godot
         run: |
           base=https://github.com/godotengine/godot/releases/download/$GODOT-stable

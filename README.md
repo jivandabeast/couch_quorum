@@ -12,11 +12,21 @@ you have installed.
 
        mkdir -p ~/Applications && curl -L https://github.com/jivandabeast/couch_quorum/releases/latest/download/couch-quorum-linux-x86_64.tar.gz | tar xz -C ~/Applications
 
-   Run it again to update. You can also download the file from the
+   You can also download the file from the
    [releases page](https://github.com/jivandabeast/couch_quorum/releases) and extract it.
 2. In Steam: Games > Add a Non-Steam Game > Browse, and pick
    `Applications/couch-quorum/couch-quorum.x86_64`.
 3. On a Deck, return to Game Mode. It is in the library under Non-Steam.
+
+### Updates
+
+At startup the app asks GitHub whether there is a newer release. If there is, an
+Update button appears; nothing is downloaded until you press it. The download is
+checked before it replaces the app, and the previous version is kept beside it as
+`couch-quorum.x86_64.old`. The check sends nothing about you, though GitHub sees
+your IP address as any website does. Turn it off with the button at the top right.
+
+Versions before 0.1.2 cannot update themselves: run the install command again.
 
 ### Library artwork
 
@@ -72,19 +82,22 @@ Run from source (Godot 4.7+). Add `-- --windowed` for a window instead of fullsc
   (needs `ffmpeg`; falls back to pack art). `still` in `games.json` is the time in seconds.
 - `scripts/pack_art.gd`: reads pack art from your Steam install; none is bundled.
 - `scripts/main.gd`, `scripts/game_card.gd`: the interface. `scripts/swipe_scroll.gd`: touch scrolling.
+- `scripts/updater.gd`: finds and installs new releases.
 - `library-art/make.py`: draws the Steam library artwork (needs Pillow).
 
-Tests (neither launches a game):
+Tests (none launches a game):
 
     godot --headless --path . --script res://tests/test_library.gd
     godot --headless --path . --script res://tests/test_ui.gd
+    godot --headless --path . --script res://tests/test_updater.gd
 
 Build (needs Godot's Linux export template, same version as the editor):
 
     mkdir -p build/couch-quorum
     godot --headless --path . --export-release "Steam Deck"
 
-Pushing a tag such as `v0.1.0` makes GitHub build and publish a release.
+To release, raise `config/version` in `project.godot`, commit, and push a matching tag
+such as `v0.1.3`. GitHub then builds and publishes it.
 
 ## License
 

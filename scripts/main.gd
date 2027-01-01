@@ -20,7 +20,9 @@ var library := SteamLibrary.new()
 var art: PackArt
 var content: PackContent
 var stills := Stills.new()
+var updater := Updater.new()
 var show_art := true
+var check_updates := true
 var save_path := "user://state.json"
 var games: Array = []
 var types: Array[String] = [""]
@@ -38,6 +40,8 @@ var _type_button: Button
 var _installed_button: Button
 var _favorites_button: Button
 var _art_button: Button
+var _updates_button: Button
+var _update_button: Button
 var _logo: TextureRect
 var _count: Label
 var _empty: Label
@@ -72,6 +76,11 @@ func _ready() -> void:
 	_build_ui()
 	library.scan()
 	refresh()
+	updater.changed.connect(_show_update)
+	add_child(updater)
+	_show_update()
+	if check_updates:
+		updater.check()
 	for arg in OS.get_cmdline_user_args():
 		if arg == "--windowed":
 			get_window().mode = Window.MODE_WINDOWED
@@ -133,6 +142,8 @@ func _unhandled_input(event: InputEvent) -> void:
 
 ## Repeats navigation while a direction is held; Godot only does this for keyboards.
 func _process(delta: float) -> void:
+	if updater.state == Updater.State.DOWNLOADING:
+		_show_update()
 	var side := -1
 	if not _launching and _window_focused:
 		side = _joypad_side()
@@ -321,6 +332,46 @@ func _activate(game: Dictionary) -> void:
 	_update_input_lock()
 
 
+func _toggle_updates() -> void:
+	check_updates = not check_updates
+	_save_state()
+	if check_updates:
+		updater.check()
+	else:
+		updater.dismiss()
+	_show_update()
+
+
+func _on_update_pressed() -> void:
+	if updater.state == Updater.State.DONE:
+		get_tree().quit()
+	else:
+		updater.install()
+
+
+func _show_update() -> void:
+	_updates_button.visible = not updater.app_path.is_empty()
+	_updates_button.text = "v%s, updates %s" % [updater.version, "on" if check_updates else "off"]
+	var offered := true
+	match updater.state:
+		Updater.State.AVAILABLE:
+			_update_button.text = "Update to %s" % updater.latest
+		Updater.State.DOWNLOADING:
+			_update_button.text = "Updating: %d%%" % updater.percent()
+		Updater.State.INSTALLING:
+			_update_button.text = "Installing..."
+		Updater.State.DONE:
+			_update_button.text = "Updated. Quit to finish"
+		Updater.State.FAILED:
+			_update_button.text = "Update failed. Retry"
+			_status.text = "Update: %s" % updater.problem
+		_:
+			offered = false
+	if not offered and _update_button.has_focus():
+		_players_button.grab_focus()
+	_update_button.visible = offered
+
+
 func _toggle_favorite() -> void:
 	if _current.is_empty():
 		return
@@ -374,6 +425,8 @@ func _build_ui() -> void:
 	heading.add_theme_font_override("font", Brand.DISPLAY_FONT)
 	heading.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_count = _label(header, "", 20)
+	_updates_button = _filter(header, _toggle_updates)
+	_updates_button.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 
 	var filters := HBoxContainer.new()
 	filters.add_theme_constant_override("separation", 12)
@@ -394,6 +447,8 @@ func _build_ui() -> void:
 		refresh())
 	_filter(filters, _pick_random).text = "Surprise me"
 	_filter(filters, func() -> void: get_tree().quit()).text = "Quit"
+	_update_button = _filter(filters, _on_update_pressed)
+	_set_active(_update_button, true)
 
 	var body := HBoxContainer.new()
 	body.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -503,9 +558,10 @@ func _load_state() -> void:
 		for id: String in state.get("favorites", []):
 			favorites[id] = true
 		show_art = state.get("show_art", true)
+		check_updates = state.get("check_updates", true)
 
 
 func _save_state() -> void:
 	var file := FileAccess.open(save_path, FileAccess.WRITE)
 	if file:
-		file.store_string(JSON.stringify({"favorites": favorites.keys(), "show_art": show_art}))
+		file.store_string(JSON.stringify({"favorites": favorites.keys(), "show_art": show_art, "check_updates": check_updates}))

@@ -65,6 +65,32 @@ func run() -> void:
 	check(main.show_art, "and on again")
 	check(main.art.banner(1) == null, "missing art falls back to the plain card")
 
+	check(not main._updates_button.visible and not main._update_button.visible, "updates are off when running from source")
+	main.updater.app_path = "/nowhere/app"
+	main.updater.latest = "v9.9.9"
+	main.updater._set_state(Updater.State.AVAILABLE)
+	await settle()
+	check(main._update_button.visible and main._update_button.text == "Update to v9.9.9", "a new version is offered")
+	await shot("6-update")
+	main._updates_button.grab_focus()
+	await press(JOY_BUTTON_A)
+	check(not main.check_updates and not main._update_button.visible, "updates can be turned off")
+	main.check_updates = true
+	main._load_state()
+	check(not main.check_updates, "the updates setting is remembered")
+	main.check_updates = true
+	main.updater._set_state(Updater.State.DONE)
+	await shot("7-updated")
+	var page: Rect2 = main.get_global_rect()
+	check(page.encloses(main._update_button.get_global_rect()) and page.encloses(main._updates_button.get_global_rect()), "the update buttons fit")
+	main.updater._set_state(Updater.State.IDLE)
+	main._update_button.visible = false
+	main.updater.app_path = ""
+	main._show_update()
+	await settle()
+	main._grid.get_child(0).grab_focus()
+	await settle()
+
 	var first := focused()
 	await press(JOY_BUTTON_DPAD_RIGHT)
 	check(focused() != first and focused() is GameCard, "d-pad right moves to another game")
