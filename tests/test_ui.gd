@@ -116,6 +116,9 @@ func run() -> void:
 	await press(JOY_BUTTON_Y)
 	check(focused() is GameCard, "Y picks a game")
 
+	for touch: bool in [true, false]:
+		await _check_swiping(touch)
+
 	main._notification(Node.NOTIFICATION_APPLICATION_FOCUS_OUT)
 	var before := focused()
 	await press(JOY_BUTTON_DPAD_UP)
@@ -164,6 +167,91 @@ func press(button: JoyButton) -> void:
 	await settle()
 	hold(button, false)
 	await settle()
+
+
+## Swipes the grid with a finger, or with the mouse as Game Mode may send it.
+func _check_swiping(touch: bool) -> void:
+	var how := "finger" if touch else "mouse"
+	var scroll: SwipeScroll = main._scroll
+	main._grid.get_child(0).grab_focus()
+	await settle()
+	var area := scroll.get_global_rect()
+	var low := area.position + Vector2(area.size.x * 0.2, area.size.y * 0.8)
+	await point(touch, low, true)
+	for i in 10:
+		await slide(touch, low - Vector2(0, 20) * (i + 1), Vector2(0, -20))
+	check(absi(scroll.scroll_vertical - 200) <= 20, "%s: the grid follows a swipe (%d)" % [how, scroll.scroll_vertical])
+	var at_lift := scroll.scroll_vertical
+	await point(touch, low - Vector2(0, 200), false)
+	await create_timer(0.3).timeout
+	check(scroll.scroll_vertical > at_lift, "%s: and glides after it" % how)
+	check(scroll.is_processing(), "%s: still gliding" % how)
+	await point(touch, low, true)
+	await point(touch, low, false)
+	check(not scroll.is_processing() and fake.opened.is_empty(), "%s: a tap stops the glide" % how)
+	check(fake.opened.is_empty() and not main._launching, "%s: swiping opens nothing" % how)
+
+	var held := scroll.scroll_vertical
+	await point(touch, low, true)
+	check(scroll.scroll_vertical == held, "%s: touching a half-hidden card does not move the grid" % how)
+	for i in 5:
+		await slide(touch, low + Vector2(0, 20) * (i + 1), Vector2(0, 20))
+	await create_timer(0.15).timeout
+	var rested := scroll.scroll_vertical
+	check(rested < held, "%s: swiping down goes back up" % how)
+	await point(touch, low + Vector2(0, 100), false)
+	await create_timer(0.1).timeout
+	check(absi(scroll.scroll_vertical - rested) <= 1, "%s: lifting after a rest does not glide" % how)
+	check(scroll.follow_focus, "%s: the controller can scroll again" % how)
+
+	if not touch:
+		var hidden: GameCard
+		for each: GameCard in main._grid.get_children():
+			var spot := each.get_global_rect()
+			if not each.has_focus() and spot.intersects(area) and not area.encloses(spot):
+				hidden = each
+		var over := hidden.get_global_rect().intersection(area).get_center()
+		var was := scroll.scroll_vertical
+		await slide(false, over, Vector2(3, 0))
+		await settle()
+		check(hidden.has_focus() and scroll.scroll_vertical == was, "mouse: pointing at a half-hidden card does not move the grid")
+
+	var card: GameCard
+	for each: GameCard in main._grid.get_children():
+		if area.encloses(each.get_global_rect()):
+			card = each
+			break
+	var middle := card.get_global_rect().get_center()
+	await point(touch, middle, true)
+	await slide(touch, middle + Vector2(0, 6), Vector2(0, 6))
+	await point(touch, middle + Vector2(0, 6), false)
+	check(fake.opened.size() == 1 and main._title.text == card.game.title, "%s: a slightly shaky tap opens that game" % how)
+	fake.opened.clear()
+	await create_timer(main.LAUNCH_LOCK_SECONDS + 0.2).timeout
+
+
+func point(touch: bool, at: Vector2, down: bool) -> void:
+	var event: InputEvent = InputEventScreenTouch.new() if touch else InputEventMouseButton.new()
+	if not touch:
+		event.button_index = MOUSE_BUTTON_LEFT
+		event.button_mask = MOUSE_BUTTON_MASK_LEFT if down else 0
+	event.position = root.get_final_transform() * at
+	event.pressed = down
+	Input.parse_input_event(event)
+	if down:
+		await settle()
+	else:
+		await process_frame
+
+
+func slide(touch: bool, to: Vector2, by: Vector2) -> void:
+	var event: InputEvent = InputEventScreenDrag.new() if touch else InputEventMouseMotion.new()
+	if not touch:
+		event.button_mask = MOUSE_BUTTON_MASK_LEFT
+	event.position = root.get_final_transform() * to
+	event.relative = root.get_final_transform().basis_xform(by)
+	Input.parse_input_event(event)
+	await process_frame
 
 
 func settle() -> void:

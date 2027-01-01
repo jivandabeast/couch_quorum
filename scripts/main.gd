@@ -32,7 +32,7 @@ var installed_only := true
 var favorites_only := false
 
 var _grid: GridContainer
-var _scroll: ScrollContainer
+var _scroll: SwipeScroll
 var _players_button: Button
 var _type_button: Button
 var _installed_button: Button
@@ -201,7 +201,7 @@ func refresh() -> void:
 		# Follow real mouse movement only, not cards scrolling under a still pointer.
 		card.gui_input.connect(func(event: InputEvent) -> void:
 			if event is InputEventMouseMotion and event.relative != Vector2.ZERO and not card.has_focus():
-				card.grab_focus())
+				_scroll.focus_in_place(card))
 		card.pressed.connect(_activate.bind(game))
 		_grid.add_child(card)
 		if target == null or game.id == keep_id:
@@ -399,10 +399,8 @@ func _build_ui() -> void:
 	body.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	body.add_theme_constant_override("separation", 24)
 	page.add_child(body)
-	_scroll = ScrollContainer.new()
+	_scroll = SwipeScroll.new()
 	_scroll.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	_scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
-	_scroll.follow_focus = true
 	body.add_child(_scroll)
 	_grid = GridContainer.new()
 	_grid.columns = COLUMNS

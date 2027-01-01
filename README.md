@@ -44,6 +44,8 @@ message at startup is harmless: the app then uses X11.
 | LB / RB | Q / E | Player count |
 | B | Esc | Jump to filters |
 
+Touch: swipe to scroll, tap to open a game.
+
 ## Known problems
 
 These come from the packs or the system, not this launcher:
@@ -69,7 +71,7 @@ Run from source (Godot 4.7+). Add `-- --windowed` for a window instead of fullsc
 - `scripts/stills.gd`: makes one picture per game from your packs' preview videos
   (needs `ffmpeg`; falls back to pack art). `still` in `games.json` is the time in seconds.
 - `scripts/pack_art.gd`: reads pack art from your Steam install; none is bundled.
-- `scripts/main.gd`, `scripts/game_card.gd`: the interface.
+- `scripts/main.gd`, `scripts/game_card.gd`: the interface. `scripts/swipe_scroll.gd`: touch scrolling.
 - `library-art/make.py`: draws the Steam library artwork (needs Pillow).
 
 Tests (neither launches a game):
